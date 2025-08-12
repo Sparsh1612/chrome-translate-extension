@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Dynamic Shortcut Keys",
+  "description": "Create and manage custom shortcut keys for Chrome.",
+  "version": "1.0",
+  "permissions": [
+    "storage",
+    "activeTab",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "commands": {
+  "translate-to-english": {
+    "suggested_key": {
+      "default": "Ctrl+Shift+Z"
+    },
+    "description": "Translate page to English"
+  }
+}
+}
